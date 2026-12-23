@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Hire — AI Recruitment & Interview Agent",
+  "description": "Structured recruitment and intelligent interview workbench for analysing candidate CVs, matching vacancy requirements, generating role-specific questions with answer guides, and producing unbiased interview reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
